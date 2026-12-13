@@ -11,3 +11,10 @@ Blueprint técnico para gerar modelos e personagens virtuais **100% por Intelig�
 - 🧬 **[Construtor Grátis de Prompt JSON Personagem Fixo](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-prompts-veo3.html)**
 - ⚡ **[Gerador Grátis de Ganchos Virais de 3 Segundos](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-ganchos-virais.html)**
 - 🎯 **[Quiz de 20 Segundos: Descubra Seu Melhor Funil de IA](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)**
+
+---
+
+## 🚀 Novas Ferramentas Grátis & Destaques do Ecossistema (19 Bots • Zero Login)
+- 🍊 **[Gerador Grátis de Roteiro & Prompt 3D de Frutas Falantes / Historinhas Virais](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-historinhas-3d-frutas-ia.html)** • Bot: [@AnimaHistoriasTVBot](https://t.me/AnimaHistoriasTVBot?start=gh_cross) *(cenas ilustrativas; consulte opções no bot)*
+- 📡 **[Simulador B2B de Alcance, Break-Even & Copy 4 Linhas (Rede 143+ Comunidades Telegram)](https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-alcance-rede-divulgacao-telegram.html)** • Bots: [@MegaRedeAnunciosBot](https://t.me/MegaRedeAnunciosBot?start=gh_cross) • [@DivulgaTurboBRBot](https://t.me/DivulgaTurboBRBot?start=gh_cross) • [@PromoBlastAdsBot](https://t.me/PromoBlastAdsBot?start=gh_cross)
+- 🤖 **[Catálogo Completo Filtrável dos 19 Bots Automatizados 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/)**
